@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyberpunk RED Test Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="arena-panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Cyberpunk RED Easy Mode AI DM Prototype</p>
+          <h1>Test Arena</h1>
+        </div>
+        <button id="newGameButton" class="icon-button" title="重新开始">↻</button>
+      </header>
+
+      <div class="scene-frame">
+        <div class="scene-sky"></div>
+        <div id="arenaTrack" class="arena-track" aria-label="Test Arena battlefield"></div>
+        <div class="rail-light"></div>
+      </div>
+
+      <div class="legend-row">
+        <span><b class="ally-dot"></b>Solo</span>
+        <span><b class="enemy-dot"></b>Booster</span>
+        <span><b class="weapon-chip"></b>武器</span>
+        <span><b class="ammo-chip"></b>弹药</span>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <section class="status-grid">
+        <article class="fighter-card ally">
+          <div>
+            <h2>Solo</h2>
+            <p id="playerCoverStatus">暴露中，无掩体。</p>
+          </div>
+          <div class="meter"><span id="playerHpBar"></span></div>
+          <p id="playerStats"></p>
+        </article>
+
+        <article class="fighter-card enemy">
+          <div>
+            <h2>Booster</h2>
+            <p id="enemyCoverStatus">暴露中，无掩体。</p>
+          </div>
+          <div class="meter"><span id="enemyHpBar"></span></div>
+          <p id="enemyStats"></p>
+        </article>
+      </section>
+
+      <section class="range-card">
+        <h2>距离</h2>
+        <p id="rangeText"></p>
+      </section>
+
+      <section class="actions-card">
+        <h2 id="actionTitle">行动</h2>
+        <div id="actions" class="action-list"></div>
+      </section>
+    </aside>
+
+    <section class="log-panel">
+      <header>
+        <h2>战斗日志</h2>
+        <button id="clearLogButton">清空</button>
+      </header>
+      <div id="battleLog" class="battle-log"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

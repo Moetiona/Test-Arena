@@ -1,0 +1,9 @@
+{
+  "name": "test-arena",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python -m http.server 8765 --directory web",
+    "build": "node -e \"console.log('Static site: no build step required')\""
+  }
+}

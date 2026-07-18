@@ -1,0 +1,22 @@
+第一步：做纯代码规则引擎
+第二步：接入 AI 作为主持人
+第三步：做文字 UI
+第四步：做多人房间
+第五步：再考虑地图、头像、纸片人、3D 背景
+
+先通过arena跑出来一个本地模型，再把它升级到网页版
+open powershell to examine the results.
+Python is required.
+in console of powershell, type follows:
+cd "D:\Cyberpunk Red"
+python main.py
+
+问题：
+
+混凝土掩体比较强力，不应该让两个混凝土掩体随机出现到战场的一侧（堆积到半侧）
+
+怎么处理敌人压制我的效果？
+1我射击vs他压制
+2我移动vs他压制 （我被压制不能动？
+3我掩体移动vs他压制
+4我压制vs他压制（投骰子比大小？在描述中加入“对面拔枪比你稍微快了那么一点，开始压制你”）

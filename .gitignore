@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+.arena_remote_state.pkl
+
+Cyberpunk_RED_Easy_Mode.pdf
+tmp_pdf_pages/
